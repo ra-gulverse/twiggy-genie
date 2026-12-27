@@ -1,0 +1,50 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "test": "node --env-file=.env.local node_modules/vitest/vitest.mjs run tests",
+    "eval": "node --env-file=.env.local --import tsx scripts/eval.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3",
+    "@fontsource-variable/dm-sans": "latest",
+    "@fontsource-variable/fraunces": "latest",
+    "@modelcontextprotocol/sdk": "^1.27",
+    "@tailwindcss/postcss": "^4",
+    "ai": "^6",
+    "better-auth": "^1.5",
+    "drizzle-orm": "^0.45",
+    "jose": "^6",
+    "lucide-react": "latest",
+    "next": "^16",
+    "postgres": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwindcss": "^4",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^2.13.0",
+    "@playwright/test": "latest",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "prettier": "^3",
+    "tsx": "^4",
+    "typescript": "^5.9",
+    "vitest": "^4"
+  }
+}
