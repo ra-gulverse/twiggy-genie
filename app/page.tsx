@@ -30,6 +30,8 @@ import {
 } from "lucide-react";
 import { Genie, Basket, Photo } from "./art";
 import { Login, Preferences } from "./forms";
+import { Dictate, Speak } from "./voice";
+import { mealPrompt } from "@/lib/suggestions";
 import { defaults, type Profile } from "@/lib/profile";
 import type { Answer } from "@/lib/agent";
 import type { Food, Preview, Cart, Order, Result, Tool } from "@/lib/contracts";
@@ -79,9 +81,12 @@ const prompts = [
   ["Something spicy", "Show me something spicy"],
   ["Under ₹300", "Find a meal under ₹300"],
   ["Quick bites", "Show me food within 25 minutes"],
-  ["Surprise me", "Surprise me with a meal"],
 ];
 export default function Home() {
+  const [occasion, setOccasion] = useState<[string, string]>([
+    "Surprise me",
+    "Surprise me with a meal",
+  ]);
   const [profile, setProfile] = useState<Profile>(defaults),
     [user, setUser] = useState("");
   const [page, go] = useState<Page>("Genie chat"),
@@ -108,6 +113,7 @@ export default function Home() {
   const count = cart.items.reduce((a, b) => a + b.quantity, 0);
   async function load() {
     let r = await fetch("/api/shop");
+    setOccasion(mealPrompt(new Date()));
     if (r.status === 503) {
       const s = await shop("search_restaurants");
       list(s);
@@ -596,7 +602,7 @@ export default function Home() {
                 </h1>
                 <p>Tell me what sounds good. I’ll find a meal that fits.</p>
                 <div className="wrap prompts">
-                  {prompts.map(([title, q], i) => {
+                  {[...prompts, occasion].map(([title, q], i) => {
                     const Icon = [Flame, Wallet, Clock3, Sparkles][i];
                     return (
                       <button
@@ -635,6 +641,16 @@ export default function Home() {
                     <div className="from">
                       <Genie size={35} />
                       Genie <small>{m.model}</small>
+                      {m.a && (
+                        <Speak
+                          text={[
+                            m.answer,
+                            ...(m.a.foods ?? []).map(
+                              (food) => food.name + " for ₹" + food.price,
+                            ),
+                          ].join(". ")}
+                        />
+                      )}
                     </div>
                     <p aria-live="polite">
                       {m.answer ||
@@ -865,8 +881,9 @@ export default function Home() {
                 onChange={(e) => type(e.target.value)}
                 maxLength={600}
                 aria-label="Message Genie"
-                placeholder="Ask Genie for a meal, a snack, anything…"
+                placeholder="Ask Genie for a meal…"
               />
+              <Dictate disabled={busy || !ready} onText={type} error={warn} />
               <button
                 className="send"
                 aria-label="Send message"
@@ -958,3 +975,4 @@ export default function Home() {
     </div>
   );
 }
+

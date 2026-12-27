@@ -11,7 +11,16 @@ const cases = JSON.parse(
 }[];
 const base = process.env.BASE_URL || "http://localhost:3000";
 const fallback = process.argv.includes("--fallback");
-const file = "results-" + (fallback ? "fallback" : "auto") + ".json";
+const production =
+  new URL(base).hostname === "twiggy-genie-khaki-six.vercel.app";
+const file =
+  "results-" +
+  (production
+    ? "production" + (fallback ? "-fallback" : "")
+    : fallback
+      ? "fallback"
+      : "auto") +
+  ".json";
 function grade(c: (typeof cases)[number], a: Answer, tools: string[]) {
   const { expect: e, profile: p } = c;
   const violations: string[] = [];

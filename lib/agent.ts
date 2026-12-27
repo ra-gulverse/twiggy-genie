@@ -5,6 +5,7 @@ import type { Call } from "./client";
 import type { Food, Preview, Order, Cart } from "./contracts";
 import { allergens, diets } from "./profile";
 import { Rule } from "./commerce";
+import { normalizeRequest } from "./suggestions";
 const cuisines = [
   "South Indian",
   "North Indian",
@@ -178,7 +179,7 @@ export async function parseRequest(
   metrics: Metrics,
   useAI: boolean,
 ) {
-  const base = fallback(text);
+  const base = fallback(normalizeRequest(text));
   if (
     !useAI ||
     process.env.USE_GEMINI !== "true" ||

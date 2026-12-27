@@ -170,6 +170,12 @@ describe("Neon commerce", () => {
       ).status,
     ).toBe("PLACED");
   });
+  test("Hinglish ordering and editing still require checkout", async () => {
+    const a = await say("Mujhe ek masala dosa 400 ke andar chahiye");
+    expect(a.preview?.total).toBeLessThanOrEqual(400);
+    expect((await say("do kar do")).preview?.items[0].quantity).toBe(2);
+    expect(await history(id)).toHaveLength(0);
+  });
   test("clarifies a missing target, edits quantity, then replaces it", async () => {
     expect((await say("make it two")).kind).toBe("clarify");
     expect((await say("order a masala dosa")).kind).toBe("preview");

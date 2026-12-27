@@ -1,5 +1,12 @@
-import { readFileSync } from "node:fs";
-for (const run of ["initial", "auto", "fallback"]) {
+import { readFileSync, existsSync } from "node:fs";
+for (const run of [
+  "initial",
+  "auto",
+  "fallback",
+  "production",
+  "production-fallback",
+]) {
+  if (!existsSync("results-" + run + ".json")) continue;
   const rows = JSON.parse(readFileSync("results-" + run + ".json", "utf8"));
   for (const mode of ["all", "gemini", "fallback", "error"]) {
     const subset = rows.filter(

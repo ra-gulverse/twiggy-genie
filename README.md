@@ -49,6 +49,12 @@ Open [localhost on port 3000](http://localhost:3000). The seed applies [001.sql]
 
 Delivery is simulated. No money changes hands. Food photos illustrate cuisines. Allergen checks use the provided dataset and cannot verify kitchen cross-contact.
 
+### Optional conveniences
+
+Genie remembers saved profile restrictions and refreshes active orders every 15 seconds. The last suggestion changes with Indian Standard Time. Try “Mujhe ek masala dosa 400 ke andar chahiye” and then “do kar do”. The parser covers common Hinglish food and quantity phrases. The interface and replies are in English.
+
+When the browser provides speech recognition, the microphone button fills the draft for review. It never submits a message or approves checkout. The speaker button reads completed replies on supported devices. Voice is opt-in and the browser may process speech through its own service. Microphone hardware and speech quality were not tested.
+
 ## MCP access
 
 Use a stateless Streamable HTTP client, with the endpoint at `/mcp` and an Authorization bearer header. A browser GET returns 405. The following creates a fresh isolated 24-hour identity without printing its token.
@@ -119,10 +125,11 @@ Five cases scored as failures even though the app declined safely. ID 5 requests
 - M1–M2 include Better Auth, editable profiles, search and menu filters, price and distance checks, persistent carts and orders, cancellation and a timestamp simulator.
 - M3 exposes exactly eight typed SDK tools. Genie uses the authenticated SDK client through the same Web Request handler. External clients connect over HTTPS.
 - M4–M5 include natural-language discovery, clarification, quantity changes and replacements, streamed tool events and response fragments, explicit checkout and separate high-value approval. The model cannot directly place orders.
-- M6 includes 40-case runs with and without Gemini. Local lint, typecheck, production build, 12 Vitest cases, four Playwright flows, SDK and Inspector checks passed.
-- Saved preferences and 15-second tracking refresh are included. Dedicated voice features, Hinglish coverage and time-based suggestions were not evaluated. The catalogue, simulator and security trade-offs are in [ARCHITECTURE.md](ARCHITECTURE.md).
+- M6 includes 40-case runs with and without Gemini. Local lint, typecheck, production build, 15 Vitest cases, four Playwright flows, SDK and Inspector checks passed.
+- Saved preferences, tracking, selected Hinglish phrases, time-aware prompts and optional browser speech controls are included. See [ARCHITECTURE.md](ARCHITECTURE.md) for the catalogue, simulator and security trade-offs.
 
 Deploy to Vercel using the Next.js preset, Node 22 and the repository root. Use Production-only sensitive variables for DATABASE_URL, BETTER_AUTH_SECRET and GOOGLE_GENERATIVE_AI_API_KEY. Set USE_GEMINI=true to enable inference. Run migrations locally. Redeploy after changing variables. A deployment without database or authentication configuration explicitly offers browse-only access and rejects transactional APIs. The Vercel GitHub login connection was unavailable for this project, so direct deployments and Git pushes are separate steps.
 
 [AI_USAGE.md](AI_USAGE.md) records the development and runtime AI contributions.
+
 
