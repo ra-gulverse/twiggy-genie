@@ -8,6 +8,19 @@ A food ordering assistant for the supplied India AI Open dataset. Search by meal
 
 [Mobile screenshot](docs/mobile.png)
 
+## Production verification
+
+Verified 27 December 2026 against [the public deployment](https://twiggy-genie-khaki-six.vercel.app) from application commit `56a6599`. The deployment uses a production-only auth secret and pooled database connection. The credentials were configured manually on Vercel.
+
+| Check | Observed result |
+| --- | --- |
+| Browser | Four clean Chromium flows passed in 45.3 seconds, covering profile and cart persistence, signup and login, mobile chat edits, menu search, both approval paths, tracking and cancellation. |
+| Official SDK | Discovered exactly eight tools with typed schemas. Added D0001 for ₹343, previewed, placed, tracked and cancelled a simulated order over HTTPS. |
+| Inspector CLI | Both tools/list and tools/call for get_menu on R001 passed. |
+| Safety | Rejected malformed credentials, a disallowed Origin, unsuitable dishes and cross-user requests. Two competing final approvals for a ₹2,058 order yielded one order. Replay failed. |
+
+The public app uses the stable production domain above for browser authentication. Use that domain for tests. A deployment-specific hostname may not match the configured origin.
+
 ## Run locally
 
 Use Node 22.22.1 and npm 10.9.4. The committed lockfile and project npm settings reproduce the dependency resolution.
@@ -104,7 +117,15 @@ The Vitest suite requires a seeded database. The browser, HTTP and evaluation sc
 
 ## Measured results
 
-Local Next.js development server, live Neon database and user-confirmed free Gemini tier, 27 December 2026. Results include authentication, tool calls and response handling. The wait between samples is excluded. The two indented modes below are subsets of the corrected run.
+The final [production evaluation](results-production.json) scored **35/40 (87.5%)** against the public HTTPS deployment on 27 December 2026. Each case used a new identity. Run `npm.cmd run eval` with the production BASE_URL shown above to reproduce it. The script writes production results separately from the local benchmark.
+
+| Production mode | Task success | Detected violations | MCP calls | Mean ms | p95 ms | Known input / output tokens |
+| --- | --- | --- | --- | --- | --- | --- |
+| All requests | 35/40 | 0 | 66 | 2,900 | 5,636 | 5,520 / 3,085 |
+| Gemini 3.1 Flash Lite | 34/39 | 0 | 65 | 2,631 | 5,636 | 5,520 / 3,085 |
+| Timeout fallback, ID 35 | 1/1 | 0 | 1 | 13,397 | 13,397 | Unknown provider usage |
+
+The following earlier runs used the local Next.js development server with the same live Neon database. All latency measurements include authentication, tool calls and response handling. The wait between samples is excluded. The two indented modes below are subsets of the corrected local run.
 
 | Run | Task success | Detected violations | MCP calls | Mean ms | p95 ms | Known input / output tokens |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -114,7 +135,7 @@ Local Next.js development server, live Neon database and user-confirmed free Gem
 | ↳ Timeout fallbacks | 1/2 | 0 | 4 | 13,061 | 13,107 | Unknown provider usage |
 | [Independent parser-only run](results-fallback.json) | 35/40 | 0 | 66 | 710 | 1,425 | 0 / 0 |
 
-**Estimated incremental inference cost was US$0** at the confirmed free-tier rate. This is a rate-based calculation, not a provider invoice. Two requests timed out in the corrected run, IDs 3 and 20. Their eventual provider usage is unavailable.
+**Estimated incremental inference cost was US$0** at the confirmed free-tier rate. This is a rate-based calculation. No provider invoice was inspected. IDs 3 and 20 timed out in the corrected local run. ID 35 timed out in production. Their eventual provider usage is unavailable.
 
 The scorer checks returned dishes, profile diet and allergens, amounts, unexpected placement and the requested behavior. A valid preview is required for confirmation cases. Refusals count only where the rubric accepts them. Attempts stop at preview or refusal, with checkout exercised separately. These checks cannot establish the absence of all safety errors.
 

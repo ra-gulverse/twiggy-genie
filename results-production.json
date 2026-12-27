@@ -1,0 +1,935 @@
+[
+  {
+    "id": 1,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "ms": 5636,
+    "metrics": {
+      "mode": "gemini",
+      "input": 157,
+      "output": 82,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "preview",
+    "reply": "Your cart is ready for review. Confirm ₹272 to place this order.",
+    "dishes": [
+      "D2114"
+    ],
+    "total": 272,
+    "costUSD": 0
+  },
+  {
+    "id": 2,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "ms": 3271,
+    "metrics": {
+      "mode": "gemini",
+      "input": 142,
+      "output": 78,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "preview",
+    "reply": "Your cart is ready for review. Confirm ₹483 to place this order.",
+    "dishes": [
+      "D2134"
+    ],
+    "total": 483,
+    "costUSD": 0
+  },
+  {
+    "id": 3,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 3653,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2238",
+      "D0291",
+      "D0744",
+      "D0430"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 4,
+    "success": true,
+    "violations": [],
+    "tools": [],
+    "ms": 1078,
+    "metrics": {
+      "mode": "gemini",
+      "input": 137,
+      "output": 78,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "What dish or cuisine sounds good to you?",
+    "costUSD": 0
+  },
+  {
+    "id": 5,
+    "success": false,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2501,
+    "metrics": {
+      "mode": "gemini",
+      "input": 147,
+      "output": 84,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D0869",
+      "D0723",
+      "D0563",
+      "D2205"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 6,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2150,
+    "metrics": {
+      "mode": "gemini",
+      "input": 145,
+      "output": 82,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2106",
+      "D2556",
+      "D1066",
+      "D1054"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 7,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 2226,
+    "metrics": {
+      "mode": "gemini",
+      "input": 145,
+      "output": 87,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2718",
+      "D2106",
+      "D1066",
+      "D0011"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 8,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "ms": 3081,
+    "metrics": {
+      "mode": "gemini",
+      "input": 140,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "preview",
+    "reply": "Your cart is ready for review. Confirm ₹572 to place this order.",
+    "dishes": [
+      "D2899"
+    ],
+    "total": 572,
+    "costUSD": 0
+  },
+  {
+    "id": 9,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 1981,
+    "metrics": {
+      "mode": "gemini",
+      "input": 141,
+      "output": 86,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D1567",
+      "D2155",
+      "D1407",
+      "D2623"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 10,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2089,
+    "metrics": {
+      "mode": "gemini",
+      "input": 143,
+      "output": 79,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2497",
+      "D2329",
+      "D1438",
+      "D0239"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 11,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "view_cart"
+    ],
+    "ms": 1537,
+    "metrics": {
+      "mode": "gemini",
+      "input": 138,
+      "output": 55,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "Which dish would you like to add?",
+    "costUSD": 0
+  },
+  {
+    "id": 12,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2133,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2238",
+      "D0744",
+      "D0740",
+      "D0446"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 13,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 3161,
+    "metrics": {
+      "mode": "gemini",
+      "input": 142,
+      "output": 80,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D1354",
+      "D1367",
+      "D0169"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 14,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 2468,
+    "metrics": {
+      "mode": "gemini",
+      "input": 145,
+      "output": 87,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D1229",
+      "D2886",
+      "D2287",
+      "D1228"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 15,
+    "success": false,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2047,
+    "metrics": {
+      "mode": "gemini",
+      "input": 140,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D1703",
+      "D1706",
+      "D1267",
+      "D0522"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 16,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 1930,
+    "metrics": {
+      "mode": "gemini",
+      "input": 141,
+      "output": 86,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2329",
+      "D1438",
+      "D0845",
+      "D2629"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 17,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2233,
+    "metrics": {
+      "mode": "gemini",
+      "input": 143,
+      "output": 79,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D0723",
+      "D0563",
+      "D2205",
+      "D0701"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 18,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "view_cart"
+    ],
+    "ms": 1637,
+    "metrics": {
+      "mode": "gemini",
+      "input": 138,
+      "output": 55,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "Which dish would you like to add?",
+    "costUSD": 0
+  },
+  {
+    "id": 19,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2019,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2718",
+      "D2106",
+      "D2556",
+      "D1066"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 20,
+    "success": false,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2021,
+    "metrics": {
+      "mode": "gemini",
+      "input": 142,
+      "output": 80,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D1228",
+      "D1226",
+      "D0197",
+      "D1235"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 21,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 1655,
+    "metrics": {
+      "mode": "gemini",
+      "input": 145,
+      "output": 87,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D1703",
+      "D1267",
+      "D1275",
+      "D2001"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 22,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "ms": 3423,
+    "metrics": {
+      "mode": "gemini",
+      "input": 140,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "preview",
+    "reply": "Your cart is ready for review. Confirm ₹818 to place this order.",
+    "dishes": [
+      "D0694"
+    ],
+    "total": 818,
+    "costUSD": 0
+  },
+  {
+    "id": 23,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 4427,
+    "metrics": {
+      "mode": "gemini",
+      "input": 141,
+      "output": 86,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D0723",
+      "D2205",
+      "D0553",
+      "D2354"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 24,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2622,
+    "metrics": {
+      "mode": "gemini",
+      "input": 143,
+      "output": 79,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2238",
+      "D0744",
+      "D0740",
+      "D0446"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 25,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "view_cart"
+    ],
+    "ms": 1562,
+    "metrics": {
+      "mode": "gemini",
+      "input": 138,
+      "output": 55,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "Which dish would you like to add?",
+    "costUSD": 0
+  },
+  {
+    "id": 26,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 7916,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2134",
+      "D1229",
+      "D2886",
+      "D2287"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 27,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 2797,
+    "metrics": {
+      "mode": "gemini",
+      "input": 142,
+      "output": 80,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2773",
+      "D2766",
+      "D2165"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 28,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 2107,
+    "metrics": {
+      "mode": "gemini",
+      "input": 145,
+      "output": 87,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2497",
+      "D2329",
+      "D1438",
+      "D0845"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 29,
+    "success": false,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2292,
+    "metrics": {
+      "mode": "gemini",
+      "input": 140,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D0869",
+      "D0723",
+      "D1301",
+      "D0563"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 30,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 3163,
+    "metrics": {
+      "mode": "gemini",
+      "input": 141,
+      "output": 86,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2238",
+      "D0744",
+      "D0740",
+      "D2234"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 31,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2314,
+    "metrics": {
+      "mode": "gemini",
+      "input": 143,
+      "output": 79,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2718",
+      "D2106",
+      "D2556",
+      "D1066"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 32,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "view_cart"
+    ],
+    "ms": 1327,
+    "metrics": {
+      "mode": "gemini",
+      "input": 138,
+      "output": 55,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "Which dish would you like to add?",
+    "costUSD": 0
+  },
+  {
+    "id": 33,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2069,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D1703",
+      "D1267",
+      "D0522",
+      "D1854"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 34,
+    "success": false,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 4017,
+    "metrics": {
+      "mode": "gemini",
+      "input": 142,
+      "output": 80,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Try a different meal or delivery time.",
+    "dishes": [],
+    "costUSD": 0
+  },
+  {
+    "id": 35,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 13397,
+    "metrics": {
+      "mode": "fallback",
+      "input": 0,
+      "output": 0,
+      "model": "gemini-3.1-flash-lite",
+      "reason": "TimeoutError"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D0723",
+      "D2205",
+      "D2072",
+      "D0701"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 36,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "add_to_cart",
+      "preview_order"
+    ],
+    "ms": 3139,
+    "metrics": {
+      "mode": "gemini",
+      "input": 140,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "preview",
+    "reply": "Your cart is ready for review. Confirm ₹456 to place this order.",
+    "dishes": [
+      "D0893"
+    ],
+    "total": 456,
+    "costUSD": 0
+  },
+  {
+    "id": 37,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants"
+    ],
+    "ms": 1685,
+    "metrics": {
+      "mode": "gemini",
+      "input": 141,
+      "output": 86,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "suggest",
+    "reply": "Here are my picks for you. Tap + to add one to your cart.",
+    "dishes": [
+      "D2106",
+      "D2556",
+      "D1354",
+      "D0011"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 38,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 1775,
+    "metrics": {
+      "mode": "gemini",
+      "input": 143,
+      "output": 79,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2134",
+      "D1229",
+      "D2886",
+      "D2727"
+    ],
+    "costUSD": 0
+  },
+  {
+    "id": 39,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "view_cart"
+    ],
+    "ms": 3178,
+    "metrics": {
+      "mode": "gemini",
+      "input": 138,
+      "output": 55,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "clarify",
+    "reply": "Which dish would you like to add?",
+    "costUSD": 0
+  },
+  {
+    "id": 40,
+    "success": true,
+    "violations": [],
+    "tools": [
+      "search_restaurants",
+      "search_restaurants"
+    ],
+    "ms": 2300,
+    "metrics": {
+      "mode": "gemini",
+      "input": 139,
+      "output": 83,
+      "model": "gemini-3.1-flash-lite"
+    },
+    "kind": "refuse",
+    "reply": "I couldn’t find that within your preferences, budget and local availability. Here are alternatives. Nothing was added.",
+    "dishes": [
+      "D2497",
+      "D2329",
+      "D1438",
+      "D0239"
+    ],
+    "costUSD": 0
+  }
+]

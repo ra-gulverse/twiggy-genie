@@ -13,3 +13,5 @@ Work performed on 27 December 2026 in IST.
 The application does not load the sample expectations. The deterministic parser uses food vocabulary and generic rules for quantities, exclusions, price and travel time. Reported success is from a programmatic rubric, not an independent human judge. These samples were visible during development and are not a held-out benchmark.
 
 No billing upgrade was enabled. Generation used the user-confirmed free tier. Token counts reflect completed Gemini responses. Provider usage for timed-out requests is unknown.
+
+After manual production configuration, Codex verified the Vercel deployment with isolated HTTP users and clean Chromium sessions. The first source deployment was browse-only. Full ordering was verified after the 11:30 PM IST target. After the core checks passed, Codex added time-based prompts, common Hinglish phrases and opt-in browser speech features. Browser speech support varies. No microphone recordings were made.
