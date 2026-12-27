@@ -926,3 +926,10 @@ select,
   white-space: normal;
   overflow-wrap: anywhere;
 }
+@media (min-width: 681px) {
+  .info h3 { min-height: 2.5em; }
+}
+@media (min-width: 761px) and (min-height: 816px) and (max-height: 940px) {
+  .welcome { padding-top: 2.7vh; }
+  .prompts { margin: 21px auto 3.5vh; }
+}
